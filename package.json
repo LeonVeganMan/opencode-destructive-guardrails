@@ -1,0 +1,40 @@
+{
+  "name": "opencode-destructive-guardrails",
+  "version": "0.1.0",
+  "description": "OpenCode plugin that asks about or blocks dangerous shell commands (filesystem, SQL, git, container/cloud) through the permission system",
+  "author": "Leonardo Cosmai <leonardo.cosmai@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LeonVeganMan/opencode-destructive-guardrails.git"
+  },
+  "homepage": "https://github.com/LeonVeganMan/opencode-destructive-guardrails#readme",
+  "bugs": {
+    "url": "https://github.com/LeonVeganMan/opencode-destructive-guardrails/issues"
+  },
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "destructive",
+    "guardrails",
+    "permissions",
+    "safety"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": [
+    "src",
+    "gui",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "bun test"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": "*"
+  }
+}

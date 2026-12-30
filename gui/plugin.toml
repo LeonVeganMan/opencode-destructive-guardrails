@@ -1,0 +1,7 @@
+id = "opencode-destructive-guardrails"
+name = "Destructive Guardrails"
+version = "0.1.0"
+contract = "1.22"
+entry = "init.ts"
+description = "Blocks destructive commands, with a Desktop toast and settings page"
+capabilities = ["server-rpc", "process", "clipboard-read", "workspace-write"]
